@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | MYSTYLE</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="index.html" class="logo">MYSTYLE.</a>
+        <a href="cart.html" class="bag">BACK TO BAG</a>
+    </header>
+
+    <main class="checkout-page">
+
+        <h1>CHECKOUT</h1>
+        <p>Almost yours. Complete your details below.</p>
+
+        <form id="checkout-form">
+
+            <section class="checkout-section">
+                <h2>CONTACT INFORMATION</h2>
+
+                <label>Full Name</label>
+                <input type="text" id="customer-name" required placeholder="Enter your full name">
+
+                <label>Email Address</label>
+                <input type="email" id="customer-email" required placeholder="Enter your email">
+
+                <label>Phone Number</label>
+                <input type="tel" id="customer-phone" required pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number">
+            </section>
+
+            <section class="checkout-section">
+                <h2>DELIVERY ADDRESS</h2>
+
+                <label>House / Flat / Building</label>
+                <input type="text" id="house" required placeholder="Enter house or flat details">
+
+                <label>Street / Area</label>
+                <input type="text" id="street" required placeholder="Enter street or area">
+
+                <label>City</label>
+                <input type="text" id="city" required placeholder="Enter city">
+
+                <label>PIN Code</label>
+                <input type="text" id="pincode" required pattern="[0-9]{6}" maxlength="6" placeholder="6-digit PIN code">
+            </section>
+
+            <section class="checkout-section">
+                <h2>PAYMENT METHOD</h2>
+
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="Cash on Delivery" checked>
+                    Cash on Delivery
+                </label>
+
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="UPI">
+                    UPI (Demo)
+                </label>
+            </section>
+
+            <button type="submit" class="checkout-submit">
+                PLACE ORDER
+            </button>
+
+        </form>
+
+        <div id="order-message"></div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 MYSTYLE. STREETWEAR FOR EVERY MOOD.</p>
+    </footer>
+
+    <script src="js/checkout.js"></script>
+</body>
+</html>
