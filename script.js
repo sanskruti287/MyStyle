@@ -223,29 +223,33 @@ function showCollection(category) {
 
 
 // Hanger click animation and category display
+// Hanger click animation and category display
 hangers.forEach(hanger => {
 
     hanger.addEventListener("click", function () {
 
-        hangers.forEach(item => item.classList.remove("active"));
+        hangers.forEach(item => {
+            item.classList.remove("active");
+            item.classList.remove("rack-moving");
+        });
 
         this.classList.add("active");
-
         this.classList.add("rack-moving");
 
         const category = this.dataset.category;
 
         setTimeout(() => {
-    showCollection(category);
-    this.classList.remove("rack-moving");
 
-    // Automatically scroll down to the products
-    collectionArea.scrollIntoView({
-        behavior: "smooth",
-        block: "start"
-    });
+            showCollection(category);
 
-}, 350);
+            this.classList.remove("rack-moving");
+
+            collectionArea.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+
+        }, 350);
 
     });
 
