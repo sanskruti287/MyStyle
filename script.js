@@ -244,17 +244,15 @@ hangers.forEach(hanger => {
 
             this.classList.remove("rack-moving");
 
-            collectionArea.scrollIntoView({
-                behavior: "smooth",
-                block: "start"
-            });
+            setTimeout(() => {
+    const targetPosition =
+        collectionArea.getBoundingClientRect().top + window.scrollY - 100;
 
-        }, 350);
-
+    window.scrollTo({
+        top: targetPosition,
+        behavior: "smooth"
     });
-
-});
-
+}, 100);
 
 // Update shopping bag count
 function updateCartCount() {
